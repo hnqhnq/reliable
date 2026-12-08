@@ -1,0 +1,44 @@
+{
+  "cpdag_path": "/home/src/Reliable/runs/c2bm/asia_predicted_shared_seed1/ges_cpdag.pkl",
+  "n_nodes": 8,
+  "node_labels": [
+    "asia",
+    "tub",
+    "smoke",
+    "lung",
+    "bronc",
+    "either",
+    "xray",
+    "dysp"
+  ],
+  "n_undirected_edges": 2,
+  "undirected_edges": [
+    {
+      "edge_id": "smoke--lung",
+      "i": 2,
+      "j": 3,
+      "node_i": "smoke",
+      "node_j": "lung",
+      "oracle": {
+        "correct": "i->j",
+        "reversed": "j->i"
+      }
+    },
+    {
+      "edge_id": "smoke--bronc",
+      "i": 2,
+      "j": 4,
+      "node_i": "smoke",
+      "node_j": "bronc",
+      "oracle": {
+        "correct": "i->j",
+        "reversed": "j->i"
+      }
+    }
+  ],
+  "pilot_defaults": {
+    "split_ratio": 0.5,
+    "n_splits": 30,
+    "phase0_max_epochs": 80
+  }
+}

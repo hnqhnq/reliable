@@ -1,0 +1,30 @@
+=== Reliable 实验快照 ===
+生成时间: 2026-12-08T20:37:14+08:00
+主机: autodl-container-70724a9771-da88cc90
+项目路径: /root/autodl-tmp/projects/reliable
+磁盘 autodl-tmp: /dev/md0         50G   19G   32G  38% /root/autodl-tmp
+
+=== 当前运行中的训练/实验进程 ===
+(无)
+
+=== GPU ===
+No devices were found
+
+=== runs 体量 ===
+926M	/root/autodl-tmp/projects/reliable/runs/bc-llm
+87M	/root/autodl-tmp/projects/reliable/runs/c2bm
+53M	/root/autodl-tmp/projects/reliable/runs/direction2
+
+=== BC-LLM cub_paper_qwen ===
+波次 status: SUCCEEDED
+results.csv 数量: 34
+
+=== C²BM 目录数 ===
+20
+
+=== Direction2 Phase0 ===
+smoke--bronc	n_splits=30	win_rate=0.467
+smoke--lung	n_splits=30	win_rate=0.333
+
+=== 残留 lock 文件（无对应进程时多为历史锁）===
+48

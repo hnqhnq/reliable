@@ -1,0 +1,2 @@
+smoke--bronc	n_splits=30	win_rate=0.467
+smoke--lung	n_splits=30	win_rate=0.333

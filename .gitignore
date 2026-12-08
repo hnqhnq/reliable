@@ -13,3 +13,7 @@ __pycache__/
 .nested-git/
 .env.llm
 tmp_doc/pip_bc_llm_install.log
+
+# save_pak offline bundles: track README/inventory; omit large archives
+save_pak/**/archives/
+save_pak/**/*.tar.gz
